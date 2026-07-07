@@ -153,3 +153,20 @@ Complete documentation covering Whisper ASR, WatsonX Llama 3, LangChain PromptTe
 ---
 
 *Jack Pumpuni Frimpong-Manso — Environmental Data Scientist | AI Engineering | Bremen, Germany*
+
+
+---
+
+## Architecture
+
+See:
+
+`docs/architecture.md`
+
+
+## Screenshots
+
+See:
+
+`assets/screenshots`
+
